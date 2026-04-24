@@ -1,0 +1,6 @@
+- Build this project as a focused browser audio visualizer for WAV and MP3 files.
+- Keep the stack Vite + React + TypeScript unless there is a clear technical reason to change it.
+- Preserve the current visual direction: cinematic, high-contrast, clean, and information-dense without feeling cluttered.
+- Prefer browser-native audio APIs and lightweight dependencies over server-side processing.
+- Treat waveform clarity, responsive canvas rendering, and readable audio metrics as first-class requirements.
+- Keep documentation current when features, commands, or architecture change.

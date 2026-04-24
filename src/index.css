@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Cinzel:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+  --bg: #0a090b;
+  --panel: #151114;
+  --text: #f4eee9;
+  --muted: #a99b99;
+  --muted-strong: #e0d4d0;
+  --accent: #e22347;
+  --accent-secondary: #f1e5d5;
+  --danger: #ff6e85;
+  --font-body: 'Barlow Condensed', 'Segoe UI', sans-serif;
+  --font-heading: 'Cinzel', Georgia, serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+  color: var(--text);
+  background: var(--bg);
+  font: 16px/1.5 var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(124, 11, 30, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(226, 35, 71, 0.12), transparent 30%),
+    linear-gradient(180deg, #09080a 0%, #111014 48%, #09080a 100%);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.42), transparent 88%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+strong,
+button {
+  font-family: var(--font-heading);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button,
+input,
+canvas {
+  border: 0;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid rgba(226, 35, 71, 0.9);
+  outline-offset: 2px;
+}
+
+a {
+  color: inherit;
+}
